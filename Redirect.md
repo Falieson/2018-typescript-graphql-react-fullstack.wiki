@@ -1,1 +1,0 @@
-[Go to the combined wiki site page for 2018-typescript-graphql-react-fullstack](/Falieson/tgrstack.com/wiki/ts-gql-react-fullstack-home-page)
